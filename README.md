@@ -40,6 +40,8 @@ figures/                 generated PDFs/PNGs used in the paper
 
 ## Reproducing the figures (no cluster needed)
 
+Use Python 3.12 or newer in a virtual environment.
+
 ```
 pip install -r requirements.txt
 python scripts/make_figures.py
